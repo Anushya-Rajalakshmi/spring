@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/First_API/First_API/pom.xml" />
+        <option value="$PROJECT_DIR$/First_project/First_project/pom.xml" />
+        <option value="$PROJECT_DIR$/Loose_coupling/Loose_coupling/pom.xml" />
+        <option value="$PROJECT_DIR$/Controller_Service/Controller_Service/pom.xml" />
+        <option value="$PROJECT_DIR$/Dependency_injector/Dependency_injector/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="ms-17" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
